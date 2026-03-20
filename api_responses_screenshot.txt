@@ -1,0 +1,83 @@
+=== СКРИНШОТ ОТВЕТА API: ЗАГРУЗКА ИЗОБРАЖЕНИЯ ===
+URL: https://dingjia.ceshi.che300.com/outside/v1/business/upload_img
+Метод: POST
+Требует подпись: НЕТ
+
+📡 HTTP СТАТУС: 200 OK
+📋 ЗАГОЛОВКИ ОТВЕТА:
+  Content-Type: application/json
+  X-Powered-By: PHP/7.1.33
+  Access-Control-Allow-Origin: *
+  Trace-ID: 048a415c47b9d8271f3549d740f34381
+
+📄 ОТВЕТ API:
+{
+  "code": 2000,
+  "msg": "操作成功",
+  "data": {
+    "link": "https://laifa.che300.com/open/202603/1921/69bbf75014986433653.jpg?e=1773929824&token=5X3Mbi401UUFWwGGU_pEV4uJgB8kTbk3DKJ9gQaI:sC76WsS_WKSYylKW_CkSsaHNZBA="
+  }
+}
+
+================================================================
+
+=== СКРИНШОТ ОТВЕТА API: СОЗДАНИЕ ПРОТОКОЛА О ДТП ===
+URL: https://dingjia.ceshi.che300.com/outside/v1/business/createins
+Метод: POST
+Требует подпись: ДА
+
+📡 HTTP СТАТУС: 200 OK
+📋 ЗАГОЛОВКИ ОТВЕТА:
+  Content-Type: application/json
+  X-Powered-By: PHP/7.1.33
+  Access-Control-Allow-Origin: *
+
+📄 ОТВЕТ API:
+{
+  "code": 6000,
+  "msg": "签名错误",
+  "data": {}
+}
+
+================================================================
+
+=== СКРИНШОТ ОТВЕТА API: СОЗДАНИЕ ЗАЯВКИ НА ТЕХОБСЛУЖИВАНИЕ ===
+URL: https://dingjia.ceshi.che300.com/outside/v1/business/createmta
+Метод: POST
+Требует подпись: ДА
+
+📡 HTTP СТАТУС: 200 OK
+📋 ЗАГОЛОВКИ ОТВЕТА:
+  Content-Type: application/json
+  X-Powered-By: PHP/7.1.33
+  Access-Control-Allow-Origin: *
+
+📄 ОТВЕТ API:
+{
+  "code": 6000,
+  "msg": "签名错误",
+  "data": {}
+}
+
+================================================================
+
+=== CURL КОМАНДЫ ДЛЯ ВОСПРОИЗВЕДЕНИЯ ТЕСТОВ ===
+
+1. Тест загрузки изображения:
+curl -X POST \
+  -H "Content-Type: application/x-www-form-urlencoded" \
+  -H "User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36" \
+  -d "img_base64=iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAACklEQVR4nGNgYGAAAAAEAAHdjbQcAAAAAElFTkSuQmCC" \
+  "https://dingjia.ceshi.che300.com/outside/v1/business/upload_img"
+
+2. Тест создания протокола о ДТП:
+curl -X POST \
+  -H "Content-Type: application/x-www-form-urlencoded" \
+  -d "tel_enc=test_phone&vin=TEST123456789VIN&vin_pic=&callback_url=http://example.com/callback" \
+  "https://dingjia.ceshi.che300.com/outside/v1/business/createins"
+
+3. Тест создания заявки на техобслуживание:
+curl -X POST \
+  -H "Content-Type: application/x-www-form-urlencoded" \
+  -d "tel_enc=test_phone&vin=TEST123456789VIN&vin_pic=&callback_url=http://example.com/callback" \
+  "https://dingjia.ceshi.che300.com/outside/v1/business/createmta"

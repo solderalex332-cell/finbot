@@ -1,0 +1,82 @@
+{
+  "upload_img": {
+    "url": "https://dingjia.ceshi.che300.com/outside/v1/business/upload_img",
+    "method": "POST",
+    "status_code": 200,
+    "headers": {
+      "Date": "Thu, 19 Mar 2026 13:10:37 GMT",
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "X-Powered-By": "PHP/7.1.33",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Credentials": "true",
+      "Access-Control-Allow-Headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type",
+      "Content-Encoding": "gzip",
+      "trace_id": "a47959cffa7815b1744babe99a202273"
+    },
+    "response_time": 2.452261,
+    "success": true,
+    "data": {
+      "code": 2000,
+      "msg": "操作成功",
+      "data": {
+        "link": "https://laifa.che300.com/open/202603/1921/69bbf5cdba661716848.jpg?e=1773929437&token=5X3Mbi401UUFWwGGU_pEV4uJgB8kTbk3DKJ9gQaI:4_EJGeVpQte0BQxGA2kqwEzE5h4="
+      }
+    },
+    "error": null,
+    "raw_response": "{\"code\":2000,\"msg\":\"操作成功\",\"data\":{\"link\":\"https:\\/\\/laifa.che300.com\\/open\\/202603\\/1921\\/69bbf5cdba661716848.jpg?e=1773929437&token=5X3Mbi401UUFWwGGU_pEV4uJgB8kTbk3DKJ9gQaI:4_EJGeVpQte0BQxGA2kqwEzE5h4=\"}}"
+  },
+  "create_ins": {
+    "url": "https://dingjia.ceshi.che300.com/outside/v1/business/createins",
+    "method": "POST",
+    "status_code": 200,
+    "headers": {
+      "Date": "Thu, 19 Mar 2026 13:10:38 GMT",
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "X-Powered-By": "PHP/7.1.33",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Credentials": "true",
+      "Access-Control-Allow-Headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type",
+      "Content-Encoding": "gzip",
+      "trace_id": "a23267d551b2e871bb8c1eb1f11ccd48"
+    },
+    "response_time": 0.253818,
+    "success": false,
+    "data": {
+      "code": 6000,
+      "msg": "签名错误",
+      "data": {}
+    },
+    "error": "Ошибка подписи: 签名错误",
+    "raw_response": "{\"code\":6000,\"msg\":\"签名错误\",\"data\":{}}"
+  },
+  "create_mta": {
+    "url": "https://dingjia.ceshi.che300.com/outside/v1/business/createmta",
+    "method": "POST",
+    "status_code": 200,
+    "headers": {
+      "Date": "Thu, 19 Mar 2026 13:10:38 GMT",
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "X-Powered-By": "PHP/7.1.33",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Credentials": "true",
+      "Access-Control-Allow-Headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type",
+      "Content-Encoding": "gzip",
+      "trace_id": "98710a36ab89fbdadf8d0e2e669280f0"
+    },
+    "response_time": 0.262455,
+    "success": false,
+    "data": {
+      "code": 6000,
+      "msg": "签名错误",
+      "data": {}
+    },
+    "error": "Ошибка подписи: 签名错误",
+    "raw_response": "{\"code\":6000,\"msg\":\"签名错误\",\"data\":{}}"
+  }
+}

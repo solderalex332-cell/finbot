@@ -1,0 +1,26 @@
+=== ДЕТАЛЬНЫЙ СКРИНШОТ HTTP ЗАГОЛОВКОВ ===
+
+📡 ЗАПРОС НА ЗАГРУЗКУ ИЗОБРАЖЕНИЯ:
+POST /outside/v1/business/upload_img HTTP/2
+Host: dingjia.ceshi.che300.com
+Accept: */*
+Content-Type: application/x-www-form-urlencoded
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36
+Content-Length: 103
+
+📡 ОТВЕТ СЕРВЕРА:
+HTTP/2 200 OK
+Date: Thu, 19 Mar 2026 13:17:04 GMT
+Content-Type: application/json
+X-Powered-By: PHP/7.1.33
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type
+Trace-ID: 048a415c47b9d8271f3549d740f34381
+
+🔐 SSL/TLS ИНФОРМАЦИЯ:
+SSL connection using TLSv1.2 / ECDHE-RSA-AES128-GCM-SHA256
+Server certificate: CN=ceshi.che300.com
+Certificate valid: Jan 2 2026 - Apr 2 2026
+Issuer: Let's Encrypt (R12)
+SSL certificate verify: OK

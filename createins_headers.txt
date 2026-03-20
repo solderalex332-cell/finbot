@@ -1,0 +1,75 @@
+Note: Unnecessary use of -X or --request, POST is already inferred.
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* Host dingjia.ceshi.che300.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 114.215.27.128
+*   Trying 114.215.27.128:443...
+* Connected to dingjia.ceshi.che300.com (114.215.27.128) port 443
+* ALPN: curl offers h2,http/1.1
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [512 bytes data]
+*  CAfile: /etc/ssl/certs/ca-certificates.crt
+*  CApath: /etc/ssl/certs
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [102 bytes data]
+* TLSv1.2 (IN), TLS handshake, Certificate (11):
+{ [2870 bytes data]
+* TLSv1.2 (IN), TLS handshake, Server key exchange (12):
+{ [556 bytes data]
+* TLSv1.2 (IN), TLS handshake, Server finished (14):
+{ [4 bytes data]
+* TLSv1.2 (OUT), TLS handshake, Client key exchange (16):
+} [37 bytes data]
+* TLSv1.2 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.2 (OUT), TLS handshake, Finished (20):
+} [16 bytes data]
+* TLSv1.2 (IN), TLS handshake, Finished (20):
+{ [16 bytes data]
+* SSL connection using TLSv1.2 / ECDHE-RSA-AES128-GCM-SHA256 / X25519 / rsaEncryption
+* ALPN: server accepted h2
+* Server certificate:
+*  subject: CN=ceshi.che300.com
+*  start date: Jan  2 17:09:04 2026 GMT
+*  expire date: Apr  2 17:09:03 2026 GMT
+*  subjectAltName: host "dingjia.ceshi.che300.com" matched cert's "*.ceshi.che300.com"
+*  issuer: C=US; O=Let's Encrypt; CN=R12
+*  SSL certificate verify ok.
+*   Certificate level 0: Public key type RSA (4096/152 Bits/secBits), signed using sha256WithRSAEncryption
+*   Certificate level 1: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption
+*   Certificate level 2: Public key type RSA (4096/152 Bits/secBits), signed using sha256WithRSAEncryption
+{ [5 bytes data]
+* using HTTP/2
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0* [HTTP/2] [1] OPENED stream for https://dingjia.ceshi.che300.com/outside/v1/business/createins
+* [HTTP/2] [1] [:method: POST]
+* [HTTP/2] [1] [:scheme: https]
+* [HTTP/2] [1] [:authority: dingjia.ceshi.che300.com]
+* [HTTP/2] [1] [:path: /outside/v1/business/createins]
+* [HTTP/2] [1] [accept: */*]
+* [HTTP/2] [1] [content-type: application/x-www-form-urlencoded]
+* [HTTP/2] [1] [user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36]
+* [HTTP/2] [1] [content-length: 89]
+} [5 bytes data]
+> POST /outside/v1/business/createins HTTP/2
+> Host: dingjia.ceshi.che300.com
+> Accept: */*
+> Content-Type: application/x-www-form-urlencoded
+> User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36
+> Content-Length: 89
+> 
+} [89 bytes data]
+< HTTP/2 200 
+< date: Thu, 19 Mar 2026 13:17:21 GMT
+< content-type: application/json
+< x-powered-by: PHP/7.1.33
+< access-control-allow-origin: *
+< access-control-allow-credentials: true
+< access-control-allow-headers: DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type
+< trace_id: a6e0144582fe9cdb4c331ba07148886c
+< 
+{ [44 bytes data]
+100   133    0    44  100    89     29     60  0:00:01  0:00:01 --:--:--    89
+* Connection #0 to host dingjia.ceshi.che300.com left intact
